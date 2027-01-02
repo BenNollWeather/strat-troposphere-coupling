@@ -45,20 +45,20 @@
   }
   .meta { color: var(--muted); font-size: 15px; }
   .meta b { color: var(--ink); font-weight: 600; }
-  nav { margin: 12px 0 4px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-  nav a, nav summary { color: inherit; text-decoration: none; font-size: 15px; border: 1px solid var(--line);
-          border-radius: 999px; padding: 7px 11px; background: var(--card); font-family: inherit; cursor: pointer; }
+  nav { margin: 14px 0 4px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 22px; padding: 8px 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+  nav a, nav summary { color: inherit; text-decoration: none; background: none; border: 0; border-radius: 0; padding: 4px 0; font: 600 15px/1.2 "Libre Franklin", sans-serif; cursor: pointer; }
   nav > a, nav > .menu > summary { display: inline-block; }
   nav summary { list-style: none; }
   nav summary::-webkit-details-marker { display: none; }
-  nav summary::after { content: ""; display: inline-block; margin-left: 7px; border-width: 4px 4px 0; border-style: solid; border-color: currentColor transparent transparent; vertical-align: 2px; }
   nav a:hover, nav a:focus-visible, nav summary:hover, nav summary:focus-visible { text-decoration: underline; }
-  nav a[aria-current="page"], nav .menu:has(a[aria-current="page"]) > summary { border-color: var(--accent); font-weight: 700; }
   nav .menu { position: relative; }
   nav > details.menu:last-of-type > .panel { left: auto; right: 0; }
-  nav .panel { position: absolute; z-index: 30; top: calc(100% + 6px); left: 0; display: grid; gap: 6px; min-width: 190px; padding: 8px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); box-shadow: 0 8px 24px rgba(0,0,0,.12); }
-  nav .panel a, nav .panel summary { display: block; text-align: left; }
-  nav .menu .menu .panel { position: static; min-width: 0; margin-top: 6px; padding: 0 0 0 8px; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+  nav .panel { position: absolute; z-index: 30; top: calc(100% + 9px); left: 0; display: grid; min-width: 220px; padding: 8px 0; background: var(--card); border: 1px solid var(--ink); border-radius: 0; box-shadow: none; }
+  nav .panel a, nav .panel summary { display: block; padding: 6px 14px; font-weight: 500; text-align: left; box-shadow: none; }
+  nav .menu .menu .panel { position: static; min-width: 0; margin-top: 0; padding: 0 0 4px 14px; border: 0; background: transparent; box-shadow: none; }
+  nav .menu .menu .panel a, nav .menu .menu .panel summary { font-size: 14px; color: var(--muted); }
+  nav a[aria-current="page"], nav details[open] > summary, nav .menu:has(a[aria-current="page"]) > summary { box-shadow: inset 0 -2px 0 var(--ink); font-weight: 700; }
+  nav .menu .menu .panel a[aria-current="page"] { color: inherit; box-shadow: inset 0 -2px 0 var(--ink); }
   @media (max-width: 650px) {
     nav { position: relative; align-items: flex-start; }
     nav > details.menu { position: static; }
